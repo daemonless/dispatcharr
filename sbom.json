@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-24T09:05:29Z",
+  "generated": "2026-11-11T20:04:59Z",
   "image": "dispatcharr",
   "tags": {
     "latest": {
       "app_version": "v0.33.0",
       "arch": "amd64",
-      "generated": "2026-10-24T09:01:19Z",
+      "generated": "2026-11-11T20:02:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -196,7 +196,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "BSD2CLAUSE"
             ],
             "name": "aom",
-            "version": "3.15.1"
+            "version": "3.15.3"
           },
           {
             "licenses": [
@@ -295,14 +295,14 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.0,1"
+            "version": "1.2.1,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -332,7 +332,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -932,7 +932,7 @@
               "BSD3CLAUSE"
             ],
             "name": "openexr",
-            "version": "3.4.16"
+            "version": "3.4.17"
           },
           {
             "licenses": [
@@ -1069,7 +1069,7 @@
               "SSPLv1"
             ],
             "name": "redis",
-            "version": "8.10.2"
+            "version": "8.10.3"
           },
           {
             "licenses": [
@@ -1270,12 +1270,12 @@
           {
             "name": "Twisted",
             "purl": "",
-            "version": "26.4.0"
+            "version": "26.10.0"
           },
           {
             "name": "amqp",
             "purl": "",
-            "version": "5.4.1"
+            "version": "5.4.2"
           },
           {
             "name": "asgiref",
@@ -1290,17 +1290,17 @@
           {
             "name": "autobahn",
             "purl": "",
-            "version": "26.10.2"
+            "version": "26.11.1"
           },
           {
             "name": "billiard",
             "purl": "",
-            "version": "4.3.1"
+            "version": "4.3.2"
           },
           {
             "name": "cbor2",
             "purl": "",
-            "version": "6.1.5"
+            "version": "6.2.1"
           },
           {
             "name": "celery",
@@ -1310,7 +1310,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.10.19"
+            "version": "2026.10.23"
           },
           {
             "name": "cffi",
@@ -1335,7 +1335,7 @@
           {
             "name": "click",
             "purl": "",
-            "version": "8.5.0"
+            "version": "8.5.1"
           },
           {
             "name": "click-didyoumean",
@@ -1380,7 +1380,7 @@
           {
             "name": "distlib",
             "purl": "",
-            "version": "0.4.2"
+            "version": "0.4.4"
           },
           {
             "name": "distro",
@@ -1460,7 +1460,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.18"
+            "version": "3.20"
           },
           {
             "name": "inflection",
@@ -1480,7 +1480,7 @@
           {
             "name": "kombu",
             "purl": "",
-            "version": "5.6.2"
+            "version": "5.7.0"
           },
           {
             "name": "lxml",
@@ -1495,7 +1495,7 @@
           {
             "name": "msgpack",
             "purl": "",
-            "version": "1.1.2"
+            "version": "1.2.4"
           },
           {
             "name": "numpy",
@@ -1510,7 +1510,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.2"
+            "version": "26.3"
           },
           {
             "name": "pillow",
@@ -1520,12 +1520,12 @@
           {
             "name": "pip",
             "purl": "",
-            "version": "26.2.2"
+            "version": "26.3"
           },
           {
             "name": "platformdirs",
             "purl": "",
-            "version": "4.10.0"
+            "version": "4.12.4"
           },
           {
             "name": "prompt_toolkit",
@@ -1540,7 +1540,7 @@
           {
             "name": "psycopg",
             "purl": "",
-            "version": "3.3.6"
+            "version": "3.3.8"
           },
           {
             "name": "pyOpenSSL",
@@ -1560,17 +1560,17 @@
           {
             "name": "pycryptodome",
             "purl": "",
-            "version": "3.24.1"
+            "version": "4.4.0"
           },
           {
             "name": "pygments",
             "purl": "",
-            "version": "2.20.0"
+            "version": "2.21.0"
           },
           {
             "name": "pyproject-hooks",
             "purl": "",
-            "version": "1.2.0"
+            "version": "1.3.3"
           },
           {
             "name": "pyrsistent",
@@ -1585,22 +1585,22 @@
           {
             "name": "python-dateutil",
             "purl": "",
-            "version": "3.0.0"
+            "version": "4.0.0"
           },
           {
             "name": "pytz",
             "purl": "",
-            "version": "2026.5"
+            "version": "2026.6"
           },
           {
             "name": "redis",
             "purl": "",
-            "version": "6.4.0"
+            "version": "8.1.0"
           },
           {
             "name": "regex",
             "purl": "",
-            "version": "2026.9.29"
+            "version": "2026.11.9"
           },
           {
             "name": "requests",
@@ -1615,7 +1615,7 @@
           {
             "name": "rich",
             "purl": "",
-            "version": "14.2.0"
+            "version": "15.0.0"
           },
           {
             "name": "service-identity",
@@ -1626,11 +1626,6 @@
             "name": "setuptools",
             "purl": "",
             "version": "70.3.0"
-          },
-          {
-            "name": "six",
-            "purl": "",
-            "version": "1.17.0"
           },
           {
             "name": "sniffio",
@@ -1645,17 +1640,17 @@
           {
             "name": "sqlparse",
             "purl": "",
-            "version": "0.6.0"
+            "version": "0.6.1"
           },
           {
             "name": "streamlink",
             "purl": "",
-            "version": "8.6.2"
+            "version": "8.6.3"
           },
           {
             "name": "tomli",
             "purl": "",
-            "version": "2.4.1"
+            "version": "2.3.2"
           },
           {
             "name": "tomli-w",
@@ -1665,7 +1660,7 @@
           {
             "name": "trio",
             "purl": "",
-            "version": "0.34.0"
+            "version": "0.35.0"
           },
           {
             "name": "trio-websocket",
@@ -1675,7 +1670,7 @@
           {
             "name": "truststore",
             "purl": "",
-            "version": "0.10.4"
+            "version": "0.10.5"
           },
           {
             "name": "txaio",
@@ -1690,7 +1685,7 @@
           {
             "name": "tzdata",
             "purl": "",
-            "version": "2026.5"
+            "version": "2026.6"
           },
           {
             "name": "tzlocal",
@@ -1705,7 +1700,7 @@
           {
             "name": "ujson",
             "purl": "",
-            "version": "6.0.0"
+            "version": "6.1.0"
           },
           {
             "name": "uritemplate",
@@ -1715,7 +1710,7 @@
           {
             "name": "urllib3",
             "purl": "",
-            "version": "2.7.0"
+            "version": "2.8.0"
           },
           {
             "name": "vine",
@@ -1725,7 +1720,7 @@
           {
             "name": "wcwidth",
             "purl": "",
-            "version": "0.9.3"
+            "version": "0.9.4"
           },
           {
             "name": "websocket-client",
@@ -1740,7 +1735,7 @@
           {
             "name": "yt-dlp",
             "purl": "",
-            "version": "2026.10.21"
+            "version": "2026.10.26"
           },
           {
             "name": "zope.event",
@@ -1764,10 +1759,10 @@
         "java": 0,
         "node": 11,
         "php": 0,
-        "python": 105,
+        "python": 104,
         "ruby": 0,
         "rust": 0,
-        "total": 276
+        "total": 275
       }
     }
   }
