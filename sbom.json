@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-11T20:04:59Z",
+  "generated": "2026-11-21T10:30:25Z",
   "image": "dispatcharr",
   "tags": {
     "latest": {
-      "app_version": "v0.33.0",
+      "app_version": "v0.34.1",
       "arch": "amd64",
-      "generated": "2026-11-11T20:02:32Z",
+      "generated": "2026-11-21T10:27:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -277,8 +277,8 @@
           },
           {
             "licenses": [
-              "LGPL3",
-              "GPLv3"
+              "GPLv3",
+              "LGPL3"
             ],
             "name": "binutils",
             "version": "2.44,1"
@@ -325,7 +325,7 @@
               "ISCL"
             ],
             "name": "doas",
-            "version": "6.4"
+            "version": "6.4_1"
           },
           {
             "licenses": [
@@ -336,8 +336,8 @@
           },
           {
             "licenses": [
-              "GPLv3+",
-              "LGPL3+"
+              "LGPL3+",
+              "GPLv3+"
             ],
             "name": "ffmpeg",
             "version": "9.0.2,1"
@@ -381,8 +381,8 @@
           },
           {
             "licenses": [
-              "GPLv3+",
-              "LGPL21+"
+              "LGPL21+",
+              "GPLv3+"
             ],
             "name": "gettext-runtime",
             "version": "1.0_1"
@@ -410,8 +410,8 @@
           },
           {
             "licenses": [
-              "GPLv3+",
-              "LGPL21+"
+              "LGPL21+",
+              "GPLv3+"
             ],
             "name": "gnutls",
             "version": "3.8.13"
@@ -690,7 +690,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libjxl",
-            "version": "0.12.0"
+            "version": "0.12.0_1"
           },
           {
             "licenses": [
@@ -730,8 +730,8 @@
           },
           {
             "licenses": [
-              "LGPL21+",
-              "GPLv3"
+              "GPLv3",
+              "LGPL21+"
             ],
             "name": "libtasn1",
             "version": "4.21.0"
@@ -932,7 +932,7 @@
               "BSD3CLAUSE"
             ],
             "name": "openexr",
-            "version": "3.4.17"
+            "version": "3.4.18"
           },
           {
             "licenses": [
@@ -996,7 +996,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -1046,14 +1046,14 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python313",
-            "version": "3.13.16"
+            "version": "3.13.18"
           },
           {
             "licenses": [
@@ -1159,8 +1159,8 @@
           },
           {
             "licenses": [
-              "GPLv2",
-              "BSD3CLAUSE"
+              "BSD3CLAUSE",
+              "GPLv2"
             ],
             "name": "zstd",
             "version": "1.5.7_2"
@@ -1240,7 +1240,7 @@
           {
             "name": "Django",
             "purl": "",
-            "version": "6.0.9"
+            "version": "6.0.10"
           },
           {
             "name": "Incremental",
@@ -1260,7 +1260,7 @@
           {
             "name": "PyYAML",
             "purl": "",
-            "version": "6.0.3"
+            "version": "6.0.4"
           },
           {
             "name": "RapidFuzz",
@@ -1300,12 +1300,12 @@
           {
             "name": "cbor2",
             "purl": "",
-            "version": "6.2.1"
+            "version": "6.3.0"
           },
           {
             "name": "celery",
             "purl": "",
-            "version": "5.6.3"
+            "version": "5.7.0"
           },
           {
             "name": "certifi",
@@ -1375,7 +1375,7 @@
           {
             "name": "dispatcharr",
             "purl": "",
-            "version": "0.33.0"
+            "version": "0.34.1"
           },
           {
             "name": "distlib",
@@ -1540,7 +1540,7 @@
           {
             "name": "psycopg",
             "purl": "",
-            "version": "3.3.8"
+            "version": "3.3.9"
           },
           {
             "name": "pyOpenSSL",
@@ -1560,7 +1560,7 @@
           {
             "name": "pycryptodome",
             "purl": "",
-            "version": "4.4.0"
+            "version": "4.5.0"
           },
           {
             "name": "pygments",
@@ -1585,7 +1585,7 @@
           {
             "name": "python-dateutil",
             "purl": "",
-            "version": "4.0.0"
+            "version": "2.9.0.post0"
           },
           {
             "name": "pytz",
@@ -1600,7 +1600,7 @@
           {
             "name": "regex",
             "purl": "",
-            "version": "2026.11.9"
+            "version": "2026.11.19"
           },
           {
             "name": "requests",
@@ -1626,6 +1626,11 @@
             "name": "setuptools",
             "purl": "",
             "version": "70.3.0"
+          },
+          {
+            "name": "six",
+            "purl": "",
+            "version": "1.17.0"
           },
           {
             "name": "sniffio",
@@ -1759,10 +1764,10 @@
         "java": 0,
         "node": 11,
         "php": 0,
-        "python": 104,
+        "python": 105,
         "ruby": 0,
         "rust": 0,
-        "total": 275
+        "total": 276
       }
     }
   }
