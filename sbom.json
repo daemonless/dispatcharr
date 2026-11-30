@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-25T13:45:58Z",
+  "generated": "2026-11-30T08:57:57Z",
   "image": "dispatcharr",
   "tags": {
     "latest": {
       "app_version": "v0.34.1",
       "arch": "amd64",
-      "generated": "2026-11-25T13:43:00Z",
+      "generated": "2026-11-30T08:54:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "BSD2CLAUSE"
             ],
             "name": "aom",
-            "version": "3.15.3"
+            "version": "3.15.3_1"
           },
           {
             "licenses": [
@@ -302,7 +302,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -317,7 +317,7 @@
               "BSD2CLAUSE"
             ],
             "name": "dav1d",
-            "version": "1.5.4"
+            "version": "1.5.5"
           },
           {
             "licenses": [
@@ -326,6 +326,13 @@
             ],
             "name": "doas",
             "version": "6.4_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -340,7 +347,7 @@
               "GPLv3+"
             ],
             "name": "ffmpeg",
-            "version": "9.0.2,1"
+            "version": "9.0.2_1,1"
           },
           {
             "licenses": [
@@ -690,7 +697,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libjxl",
-            "version": "0.12.0_1"
+            "version": "0.13.0"
           },
           {
             "licenses": [
@@ -1000,6 +1007,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
               "Libpng"
             ],
             "name": "png",
@@ -1010,14 +1024,14 @@
               "PostgreSQL"
             ],
             "name": "postgresql17-client",
-            "version": "17.11"
+            "version": "17.12"
           },
           {
             "licenses": [
               "PostgreSQL"
             ],
             "name": "postgresql17-server",
-            "version": "17.11"
+            "version": "17.12"
           },
           {
             "licenses": [
@@ -1168,63 +1182,7 @@
         ],
         "go": [],
         "java": [],
-        "node": [
-          {
-            "name": "@jupyterlite/app",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-consoles",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-edit",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-lab",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-notebooks",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-repl",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-tree",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/pyodide-kernel-extension",
-            "purl": "",
-            "version": "0.5.2"
-          },
-          {
-            "name": "MathJax-grunt-cleaner",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "jupyterlab-jupytext",
-            "purl": "",
-            "version": "1.4.5"
-          },
-          {
-            "name": "jupyterlab_pygments",
-            "purl": "",
-            "version": "0.3.0"
-          }
-        ],
+        "node": [],
         "php": [],
         "python": [
           {
@@ -1290,7 +1248,7 @@
           {
             "name": "autobahn",
             "purl": "",
-            "version": "26.11.1"
+            "version": "26.11.2"
           },
           {
             "name": "billiard",
@@ -1431,11 +1389,6 @@
             "name": "drf-spectacular",
             "purl": "",
             "version": "0.30.0"
-          },
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
           },
           {
             "name": "gevent",
@@ -1600,7 +1553,7 @@
           {
             "name": "regex",
             "purl": "",
-            "version": "2026.11.24"
+            "version": "2026.11.25"
           },
           {
             "name": "requests",
@@ -1759,15 +1712,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 160,
+        "freebsd": 162,
         "go": 0,
         "java": 0,
-        "node": 11,
+        "node": 0,
         "php": 0,
-        "python": 105,
+        "python": 104,
         "ruby": 0,
         "rust": 0,
-        "total": 276
+        "total": 266
       }
     }
   }
