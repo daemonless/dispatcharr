@@ -11,7 +11,7 @@ ARG UPSTREAM_JQ=".tag_name"
 # ── Stage 1: Frontend ──────────────────────────────────────────────────────────
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS frontend-builder
 
-ARG NODE_VERSION=22
+ARG NODE_VERSION=24
 
 RUN pkg update && \
     pkg install -y node${NODE_VERSION} npm-node${NODE_VERSION} git && \
