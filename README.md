@@ -19,12 +19,29 @@ Dispatcharr — stream dispatching and channel management.
 | **Source** | [https://github.com/Dispatcharr/Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) |
 | **Website** | [https://dispatcharr.io/](https://dispatcharr.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **FreeBSD Port**. Built from latest FreeBSD packages. | Most users — recommended. |
+> **Work in Progress**: This is an all-in-one (AIO) image — PostgreSQL, Redis,
+> Nginx, Celery, Daphne, and the Django app all run inside a single container.
+
+**First run**: the container initialises a fresh PostgreSQL cluster under `/data/postgres`
+and runs Django migrations automatically. This takes a few extra seconds on first start.
+
+**PostgreSQL requires `allow.sysvipc`** in the jail. Add the annotation to your podman run
+command or compose deploy block:
+```sh
+podman run --annotation 'org.freebsd.jail.allow.sysvipc=true' ...
+```
+
+**`DJANGO_SECRET_KEY`**: if not provided, a random key is auto-generated on first start
+and persisted to `/data/secret_key`. Set it explicitly if you need a stable key across
+container recreations.
+
+**AI channel matching** (torch / sentence-transformers) is not available in this build —
+PyTorch exists in FreeBSD ports but Python 3.13 support is not yet available
+([FreeBSD bug #285957](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=285957), expected ~2027).
+The rest of Dispatcharr is fully functional.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -135,6 +152,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Dispatcharr** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install dispatcharr
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -189,27 +214,10 @@ Open `http://<server>:9191` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `9191` | TCP | Web UI |
 
-> **Work in Progress**: This is an all-in-one (AIO) image — PostgreSQL, Redis,
-> Nginx, Celery, Daphne, and the Django app all run inside a single container.
-
-**First run**: the container initialises a fresh PostgreSQL cluster under `/data/postgres`
-and runs Django migrations automatically. This takes a few extra seconds on first start.
-
-**PostgreSQL requires `allow.sysvipc`** in the jail. Add the annotation to your podman run
-command or compose deploy block:
-```sh
-podman run --annotation 'org.freebsd.jail.allow.sysvipc=true' ...
-```
-
-**`DJANGO_SECRET_KEY`**: if not provided, a random key is auto-generated on first start
-and persisted to `/data/secret_key`. Set it explicitly if you need a stable key across
-container recreations.
-
-**AI channel matching** (torch / sentence-transformers) is not available in this build —
-PyTorch exists in FreeBSD ports but Python 3.13 support is not yet available
-([FreeBSD bug #285957](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=285957), expected ~2027).
-The rest of Dispatcharr is fully functional.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **FreeBSD Port**. Built from latest FreeBSD packages. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
