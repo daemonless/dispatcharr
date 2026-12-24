@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T09:35:32Z",
+  "generated": "2026-12-24T00:08:48Z",
   "image": "dispatcharr",
   "tags": {
     "latest": {
-      "app_version": "v0.35.0",
+      "app_version": "v0.35.1",
       "arch": "amd64",
-      "generated": "2026-12-21T09:33:40Z",
+      "generated": "2026-12-24T00:07:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1248,7 +1248,7 @@
           {
             "name": "autobahn",
             "purl": "",
-            "version": "26.11.2"
+            "version": "26.12.1"
           },
           {
             "name": "billiard",
@@ -1333,7 +1333,7 @@
           {
             "name": "dispatcharr",
             "purl": "",
-            "version": "0.35.0"
+            "version": "0.35.1"
           },
           {
             "name": "distlib",
@@ -1493,7 +1493,7 @@
           {
             "name": "psycopg",
             "purl": "",
-            "version": "3.3.10"
+            "version": "3.3.11"
           },
           {
             "name": "pyOpenSSL",
@@ -1553,7 +1553,7 @@
           {
             "name": "regex",
             "purl": "",
-            "version": "2026.12.19"
+            "version": "2026.12.23"
           },
           {
             "name": "requests",
@@ -1633,7 +1633,7 @@
           {
             "name": "txaio",
             "purl": "",
-            "version": "26.11.1"
+            "version": "26.12.1"
           },
           {
             "name": "typing_extensions",
