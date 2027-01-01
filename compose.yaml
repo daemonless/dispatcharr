@@ -3,7 +3,7 @@ name: dispatcharr
 x-daemonless:
   title: "Dispatcharr"
   icon: ":material-television-play:"
-  category: "Media Management"
+  category: "Media Automation"
   description: "Dispatcharr — stream dispatching and channel management."
   upstream_url: "https://github.com/Dispatcharr/Dispatcharr"
   web_url: "https://dispatcharr.io/"
